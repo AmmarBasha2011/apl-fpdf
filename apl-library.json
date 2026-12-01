@@ -1,0 +1,20 @@
+{
+  "name": "fpdf",
+  "package": "fpdf2",
+  "version": "1.0.0",
+  "title": "مكتبة fpdf — إنشاء ملفات PDF للغة APL",
+  "description": "إنشاء ملفات PDF. كلمات عربية للغة APL تلف حزمة fpdf.",
+  "entry": "fpdf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fpdf2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fpdf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fpdf"
+}
